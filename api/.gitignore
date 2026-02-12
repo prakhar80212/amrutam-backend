@@ -1,0 +1,81 @@
+# ===============================
+# Dependencies
+# ===============================
+node_modules/
+
+# ===============================
+# Build / Compiled Output
+# ===============================
+dist/
+build/
+
+# ===============================
+# Environment Variables
+# ===============================
+.env
+.env.*
+!.env.example
+
+# ===============================
+# Logs
+# ===============================
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# ===============================
+# Coverage
+# ===============================
+coverage/
+.nyc_output/
+
+# ===============================
+# Runtime Data
+# ===============================
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# ===============================
+# Temporary Files
+# ===============================
+.temp/
+.tmp/
+
+# ===============================
+# OS Files
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# IDE & Editor Files
+# ===============================
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# ===============================
+# TypeScript
+# ===============================
+*.tsbuildinfo
+
+# ===============================
+# Diagnostic Reports
+# ===============================
+report.*.json
